@@ -10,7 +10,6 @@
                     </value>
                 </Operation>
 
-<!-- WEAPON RACK: WEAPONS ONLY -->
                 <Operation Class="PatchOperationAdd">
                     <xpath>Defs/ThingDef[defName="ASF_WeaponRack"]/building</xpath>
                     <value>
