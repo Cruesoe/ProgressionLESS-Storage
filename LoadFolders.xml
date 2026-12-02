@@ -28,6 +28,7 @@
     <li IfModActiveAll="ponpeco.PFSF,ReBuild.COTR.DoorsAndCorners">Common/Mods and Shit/Ponpeco Furnitures Sci-Fi + ReBuild</li>
     <li IfModActive="sbz.Bookcase">Common/Mods and Shit/SBZ Bookcase</li>
     <li IfModActive="natsuki.manipulatorbeam">Common/Mods and Shit/Manipulator Beam Emitter</li>
+    <li IfModActiveAll="GMMP.Market,adaptive.storage.framework">Common/Mods and Shit/Gerrymon Market</li>
   </v1.6>
   <v1.7>
     <li>/</li>
@@ -58,5 +59,6 @@
     <li IfModActiveAll="ponpeco.PFSF,ReBuild.COTR.DoorsAndCorners">Common/Mods and Shit/Ponpeco Furnitures Sci-Fi + ReBuild</li>
     <li IfModActive="sbz.Bookcase">Common/Mods and Shit/SBZ Bookcase</li>
     <li IfModActive="natsuki.manipulatorbeam">Common/Mods and Shit/Manipulator Beam Emitter</li>
+    <li IfModActiveAll="GMMP.Market,adaptive.storage.framework">Common/Mods and Shit/Gerrymon Market</li>
   </v1.7>
 </loadFolders>
