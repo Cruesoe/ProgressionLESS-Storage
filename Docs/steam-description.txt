@@ -14,7 +14,7 @@
 Progression: Storage adds up to [b]22 research projects[/b] depending on your storage mods. This fork cuts that to [b]at most 4[/b], one per era:
 [list]
 [*][b]Basic storage[/b] (Neolithic): shelves, pallets, racks, baskets, sacks, bales and other simple storage.
-[*][b]Crates and chests[/b] (Medieval): crates, barrels, chests, strongboxes and meat hooks.
+[*][b]Medieval storage[/b] (Medieval): crates, barrels, chests, strongboxes and meat hooks.
 [*][b]Display pod[/b] (Spacer)
 [*][b]Manipulator beam emitter[/b] (Ultra)
 [/list]

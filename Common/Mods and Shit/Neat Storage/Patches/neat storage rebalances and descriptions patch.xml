@@ -1,6 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Patch>
-	<!-- Research: crates to Crates and chests, display shelves to Basic storage -->
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/ThingDef[@Name="sbzCrateBase"]/researchPrerequisites</xpath>
 		<value>
@@ -118,7 +117,6 @@
 			</building>
 		</value>
 	</Operation>
-  <!-- Pallets: unrestricted, 6 stacks per tile (as the source's sbzCrateBase) -->
 	<Operation Class="PatchOperationAdd">
 		<xpath>Defs/ThingDef[defName="sbz_MiniPallet"]</xpath>
 		<value>

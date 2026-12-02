@@ -271,7 +271,6 @@
             </match>
 	</Operation>
 
-	<!-- Drum research -->
 	<Operation Class="PatchOperationConditional">
 		<xpath>Defs/ThingDef[defName="sbz_Drum"]/researchPrerequisites</xpath>
 		<match Class="PatchOperationReplace">

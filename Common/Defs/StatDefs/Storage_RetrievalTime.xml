@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-  <!-- Seconds to retrieve an item when every slot holds a different item; scaled by variety (see RetrievalTimeExtension). 0 = instant -->
+  <!-- Seconds to retrieve an item when every slot holds a different item; 0 = instant -->
   <StatDef>
     <defName>Ferny_RetrievalTime</defName>
     <label>retrieval time</label>
