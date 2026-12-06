@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Vin_WP" or defName="Vin_WPS"]/researchPrerequisites</xpath>
+    <value>
+      <li>Ferny_Shelves</li>
+    </value>
+  </Operation>
+</Patch>

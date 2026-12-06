@@ -29,6 +29,8 @@
     <li IfModActive="sbz.Bookcase">Common/Mods and Shit/SBZ Bookcase</li>
     <li IfModActive="natsuki.manipulatorbeam">Common/Mods and Shit/Manipulator Beam Emitter</li>
     <li IfModActiveAll="GMMP.Market,adaptive.storage.framework">Common/Mods and Shit/Gerrymon Market</li>
+    <li IfModActive="dankpyon.medieval.overhaul,reel.expanded.storage" IfModActiveAll="vin.warehouse.storage">Common/Mods and Shit/Warehouse Storage + MO or Reel</li>
+    <li IfModActive="vin.warehouse.storage">Common/Mods and Shit/Warehouse Storage</li>
   </v1.6>
   <v1.7>
     <li>/</li>
@@ -60,5 +62,7 @@
     <li IfModActive="sbz.Bookcase">Common/Mods and Shit/SBZ Bookcase</li>
     <li IfModActive="natsuki.manipulatorbeam">Common/Mods and Shit/Manipulator Beam Emitter</li>
     <li IfModActiveAll="GMMP.Market,adaptive.storage.framework">Common/Mods and Shit/Gerrymon Market</li>
+    <li IfModActive="dankpyon.medieval.overhaul,reel.expanded.storage" IfModActiveAll="vin.warehouse.storage">Common/Mods and Shit/Warehouse Storage + MO or Reel</li>
+    <li IfModActive="vin.warehouse.storage">Common/Mods and Shit/Warehouse Storage</li>
   </v1.7>
 </loadFolders>

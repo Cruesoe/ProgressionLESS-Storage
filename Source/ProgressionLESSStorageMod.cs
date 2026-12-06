@@ -11,7 +11,7 @@ namespace ProgressionLESSStorage
         public ProgressionLESSStorageMod(ModContentPack content) : base(content)
         {
             Settings = GetSettings<ProgressionLESSStorageSettings>();
-            new Harmony("cruesoe.progressionlessstorage").PatchAll();
+            new Harmony("cruesoe.progressionlessstorage").PatchAll(typeof(ProgressionLESSStorageMod).Assembly);
         }
 
         public override string SettingsCategory() => "ProgressionLESS: Storage";

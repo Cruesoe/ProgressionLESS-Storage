@@ -12,7 +12,7 @@
     <researchViewY>10.30</researchViewY>
     <prerequisites>
       <li MayRequire="sbz.neatstorage">Ferny_Shelves</li>
-      <li MayRequireAnyOf="ferny.progressionfurniture,cruesoe.progressionlessfurniture">Ferny_WindowWall</li>
+      <li MayRequire="cruesoe.progressionlessfurniture">Ferny_WindowWall</li>
     </prerequisites>
   </ResearchProjectDef>
 
