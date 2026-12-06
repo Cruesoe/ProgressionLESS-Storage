@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Vin_CB"]/statBases</xpath>
+    <value>
+      <Ferny_RetrievalTime>20</Ferny_RetrievalTime>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Vin_CBS"]/statBases</xpath>
+    <value>
+      <Ferny_RetrievalTime>3</Ferny_RetrievalTime>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Vin_DLR"]/statBases</xpath>
+    <value>
+      <Ferny_RetrievalTime>8</Ferny_RetrievalTime>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Vin_TLR"]/statBases</xpath>
+    <value>
+      <Ferny_RetrievalTime>12</Ferny_RetrievalTime>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Vin_WPS"]/statBases</xpath>
+    <value>
+      <Ferny_RetrievalTime>5</Ferny_RetrievalTime>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Vin_WP"]/statBases</xpath>
+    <value>
+      <Ferny_RetrievalTime>10</Ferny_RetrievalTime>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="Vin_DLR"]/label</xpath>
+    <value>
+      <label>cardboard storage rack</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="Vin_TLR"]/label</xpath>
+    <value>
+      <label>large cardboard storage rack</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="Vin_WP"]/label</xpath>
+    <value>
+      <label>large weapon crates</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="Vin_WPS"]/label</xpath>
+    <value>
+      <label>weapon crates</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="Vin_CB" or defName="Vin_CBS" or defName="Vin_DLR" or defName="Vin_TLR" or defName="Vin_WP" or defName="Vin_WPS"]/researchPrerequisites</xpath>
+    <value>
+      <researchPrerequisites Inherit="False">
+        <li>Ferny_WarehouseStorage</li>
+      </researchPrerequisites>
+    </value>
+  </Operation>
+</Patch>

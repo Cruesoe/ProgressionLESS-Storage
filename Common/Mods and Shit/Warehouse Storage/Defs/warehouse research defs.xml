@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ResearchProjectDef>
+    <defName>Ferny_WarehouseStorage</defName>
+    <label>warehouse storage</label>
+    <description>Organize goods in cardboard boxes and metal storage racks, and build dedicated crates for storing weapons.</description>
+    <baseCost>700</baseCost>
+    <tab>Main</tab>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>2.00</researchViewX>
+    <researchViewY>10.30</researchViewY>
+    <prerequisites>
+      <li>Smithing</li>
+      <li MayRequireAnyOf="dankpyon.medieval.overhaul,reel.expanded.storage,sbz.NeatStorage">Ferny_Boxes</li>
+    </prerequisites>
+  </ResearchProjectDef>
+</Defs>
