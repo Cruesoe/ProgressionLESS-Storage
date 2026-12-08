@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <VEF.Buildings.HiddenDesignatorsDef>
+    <defName>ProgressionLESSStorage_VanillaRanching_HiddenDesignators</defName>
+    <hiddenDesignators>
+      <li>VRE_AnimalTrough</li>
+    </hiddenDesignators>
+  </VEF.Buildings.HiddenDesignatorsDef>
+</Defs>

@@ -64,5 +64,6 @@
     <li IfModActiveAll="GMMP.Market,adaptive.storage.framework">Common/Mods and Shit/Gerrymon Market</li>
     <li IfModActive="dankpyon.medieval.overhaul,reel.expanded.storage" IfModActiveAll="vin.warehouse.storage">Common/Mods and Shit/Warehouse Storage + MO or Reel</li>
     <li IfModActive="vin.warehouse.storage">Common/Mods and Shit/Warehouse Storage</li>
+    <li IfModActive="vanillaexpanded.ranching">Common/Mods and Shit/Vanilla Ranching Expanded</li>
   </v1.7>
 </loadFolders>

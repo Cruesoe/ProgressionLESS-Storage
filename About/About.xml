@@ -14,7 +14,7 @@ Integrates storage mods into vanilla progression, so each storage building unloc
 
 Some storage takes time to retrieve items from: the more different kinds of item it holds, the longer it takes, and pawns with poor manipulation or sight are slower. It can be turned off in the mod settings.
 
-The "LESS" is less research: Progression: Storage adds up to 24 research projects depending on your storage mods. This fork cuts that to at most 5, one per era: basic storage (Neolithic), medieval storage (Medieval), warehouse storage (Industrial), display pod (Spacer) and manipulator beam emitter (Ultra). Other industrial storage uses the vanilla research it already builds on. Every building stays in the same era, and still needs the other research it did before.
+The "LESS" is less research: Progression: Storage adds up to 25 research projects depending on your storage mods. This fork cuts that to at most 5, one per era: basic storage (Neolithic), medieval storage (Medieval), warehouse storage (Industrial), display pod (Spacer) and manipulator beam emitter (Ultra). Other industrial storage uses the vanilla research it already builds on. Every building stays in the same era, and still needs the other research it did before.
 
 Forked from Progression: Storage by ferny.
 Huge thanks to ferny for the original mod and all the Progression work this builds on. Replaces the original; do not use both.
@@ -66,6 +66,7 @@ For a really good modpack, check out The Progression Modpack on the Steam Worksh
     <li>jdgg.adaptive.cargoholds</li>
     <li>sbz.gravshipstorage</li>
     <li>eeg.moxasf</li>
+    <li>adaptive.storage.framework</li>
     <li>ponpeco.PFSF</li>
     <li>ReBuild.COTR.DoorsAndCorners</li>
     <li>sbz.Bookcase</li>
