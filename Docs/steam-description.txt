@@ -11,9 +11,10 @@
 [/list]
 
 [h2]Why "LESS"?[/h2]
-Progression: Storage adds up to [b]24 research projects[/b] depending on your storage mods. This fork cuts that to [b]at most 5[/b], one per era:
+Progression: Storage adds up to [b]27 research projects[/b] depending on your storage mods. This fork cuts that to [b]at most 6[/b]:
 [list]
 [*][b]Basic storage[/b] (Neolithic): shelves, pallets, racks, baskets, sacks, bales and other simple storage.
+[*][b]Dishware[/b] (Neolithic): Medieval Overhaul: Adaptive Storage's serving plates and bowls, and Erin's Decorations' pet bowl.
 [*][b]Medieval storage[/b] (Medieval): crates, barrels, chests, strongboxes and meat hooks.
 [*][b]Warehouse storage[/b] (Industrial): Warehouse Storage's cardboard boxes, cardboard racks and weapon crates.
 [*][b]Display pod[/b] (Spacer)

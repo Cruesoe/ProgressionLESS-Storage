@@ -713,4 +713,37 @@
       </defaultStorageSettings>
     </value>
   </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="EEG_ServingPlate" or defName="EEG_ServingBowl"]/researchPrerequisites</xpath>
+    <value>
+      <researchPrerequisites Inherit="false">
+        <li>Ferny_ServingPlate</li>
+      </researchPrerequisites>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationRemove">
+    <xpath>Defs/ThingDef[defName="EEG_ServingPlate" or defName="EEG_ServingBowl" or defName="EEG_ServingSpot"]/designatorDropdown</xpath>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="ED_PetBowl"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="ED_PetBowl"]/researchPrerequisites</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="ED_PetBowl"]/researchPrerequisites</xpath>
+        <value>
+          <researchPrerequisites Inherit="false">
+            <li>Ferny_ServingPlate</li>
+          </researchPrerequisites>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="ED_PetBowl"]</xpath>
+        <value>
+          <researchPrerequisites Inherit="false">
+            <li>Ferny_ServingPlate</li>
+          </researchPrerequisites>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
 </Patch>

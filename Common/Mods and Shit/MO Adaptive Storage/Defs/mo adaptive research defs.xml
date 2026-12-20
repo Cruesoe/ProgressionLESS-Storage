@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ResearchProjectDef>
+    <defName>Ferny_ServingPlate</defName>
+    <label>Dishware</label>
+    <description>Make serving plates and bowls for keeping meals ready on tables.</description>
+    <baseCost>100</baseCost>
+    <tab>Main</tab>
+    <techLevel>Neolithic</techLevel>
+    <researchViewX>10.00</researchViewX>
+    <researchViewY>10.30</researchViewY>
+    <prerequisites>
+      <li MayRequireAnyOf="ferny.progressionkitchen,cruesoe.progressionlesskitchen">Ferny_SimpleMeals</li>
+      <li MayRequire="oskarpotocki.vfe.tribals">VFET_Construction</li>
+    </prerequisites>
+  </ResearchProjectDef>
+</Defs>
