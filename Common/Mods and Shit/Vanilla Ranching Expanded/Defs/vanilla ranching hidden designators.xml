@@ -3,7 +3,7 @@
   <VEF.Buildings.HiddenDesignatorsDef>
     <defName>ProgressionLESSStorage_VanillaRanching_HiddenDesignators</defName>
     <hiddenDesignators>
-      <li>VRE_AnimalTrough</li>
+      <li MayRequire="reel.expanded.storage">ReelStorageAnimalFeeder</li>
     </hiddenDesignators>
   </VEF.Buildings.HiddenDesignatorsDef>
 </Defs>
