@@ -717,7 +717,9 @@
     <xpath>Defs/ThingDef[defName="EEG_ServingPlate" or defName="EEG_ServingBowl"]/researchPrerequisites</xpath>
     <value>
       <researchPrerequisites Inherit="false">
-        <li>Ferny_ServingPlate</li>
+        <li>Ferny_Shelves</li>
+        <li MayRequireAnyOf="ferny.progressionkitchen,cruesoe.progressionlesskitchen">Ferny_SimpleMeals</li>
+        <li MayRequire="oskarpotocki.vfe.tribals">VFET_Construction</li>
       </researchPrerequisites>
     </value>
   </Operation>
@@ -732,7 +734,9 @@
         <xpath>Defs/ThingDef[defName="ED_PetBowl"]/researchPrerequisites</xpath>
         <value>
           <researchPrerequisites Inherit="false">
-            <li>Ferny_ServingPlate</li>
+            <li>Ferny_Shelves</li>
+            <li MayRequireAnyOf="ferny.progressionkitchen,cruesoe.progressionlesskitchen">Ferny_SimpleMeals</li>
+            <li MayRequire="oskarpotocki.vfe.tribals">VFET_Construction</li>
           </researchPrerequisites>
         </value>
       </match>
@@ -740,7 +744,9 @@
         <xpath>Defs/ThingDef[defName="ED_PetBowl"]</xpath>
         <value>
           <researchPrerequisites Inherit="false">
-            <li>Ferny_ServingPlate</li>
+            <li>Ferny_Shelves</li>
+            <li MayRequireAnyOf="ferny.progressionkitchen,cruesoe.progressionlesskitchen">Ferny_SimpleMeals</li>
+            <li MayRequire="oskarpotocki.vfe.tribals">VFET_Construction</li>
           </researchPrerequisites>
         </value>
       </nomatch>
