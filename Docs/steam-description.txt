@@ -21,7 +21,7 @@ Progression: Storage adds up to [b]27 research projects[/b] depending on your st
 [/list]
 Other industrial storage (drums, safes, fridges) uses the vanilla research it already builds on: Machining and Air conditioning.
 
-With Medieval Overhaul: Adaptive Storage, its serving plates and bowls, and Erin's Decorations' pet bowl, need Basic storage and Simple meals.
+With Medieval Overhaul: Adaptive Storage, its serving plates and bowls, and Erin's Decorations' pet bowl, need Basic storage, and Simple meals with Progression: Kitchen.
 
 Every building stays in the same era, and still needs any other research it did before.
 
