@@ -70,14 +70,20 @@
                         </value>
                     </li>
 
-                    <li Class="PatchOperationRemove">
+                    <li Class="PatchOperationConditional">
                         <xpath>Defs/ThingDef[defName="ASF_SmallLogPile"]/building/defaultStorageSettings/filter/thingDefs/li[text()='WoodLog']</xpath>
+                        <match Class="PatchOperationRemove">
+                            <xpath>Defs/ThingDef[defName="ASF_SmallLogPile"]/building/defaultStorageSettings/filter/thingDefs/li[text()='WoodLog']</xpath>
+                        </match>
                     </li>
                     <li Class="PatchOperationRemove">
                         <xpath>Defs/ThingDef[defName="ASF_SmallLogPile"]/building/fixedStorageSettings/filter/thingDefs/li[text()='WoodLog']</xpath>
                     </li>
-                    <li Class="PatchOperationRemove">
+                    <li Class="PatchOperationConditional">
                         <xpath>Defs/ThingDef[defName="ASF_LargeLogPile"]/building/defaultStorageSettings/filter/thingDefs/li[text()='WoodLog']</xpath>
+                        <match Class="PatchOperationRemove">
+                            <xpath>Defs/ThingDef[defName="ASF_LargeLogPile"]/building/defaultStorageSettings/filter/thingDefs/li[text()='WoodLog']</xpath>
+                        </match>
                     </li>
                     <li Class="PatchOperationRemove">
                         <xpath>Defs/ThingDef[defName="ASF_LargeLogPile"]/building/fixedStorageSettings/filter/thingDefs/li[text()='WoodLog']</xpath>
